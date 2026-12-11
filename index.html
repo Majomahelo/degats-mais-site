@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dégâts Maïs — surfaces détruites et pertes de récolte du maïs</title>
+<meta name="description" content="Application Android pour l'estimateur de dégâts de gibier sur maïs grain et ensilage : comptages, surfaces détruites, pertes de récolte, synthèse en CSV ou en image.">
+<link rel="icon" href="img/logo.png">
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #111a28; background: #f4f6fa; }
+  @media (prefers-color-scheme: dark) { body { color: #e6ecf5; background: #0b1019; } a { color: #8fb4f0; } }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { color: #153a6e; line-height: 1.15; } @media (prefers-color-scheme: dark) { h1 { color: #8fb4f0; } }
+  h2 { margin-top: 28px; font-size: 20px; }
+  .muted { color: #4d5b70; font-size: 14px; } @media (prefers-color-scheme: dark) { .muted { color: #9eabbf; } }
+</style>
+<style>
+  header { background: #153a6e; color: #fff; padding: 28px 20px; border-bottom: 6px solid #f2b705; }
+  header .in { max-width: 760px; margin: 0 auto; display: flex; gap: 18px; align-items: center; }
+  header img { width: 84px; height: 84px; border-radius: 18px; }
+  header h1 { color: #fff; margin: 0; font-size: 34px; } header p { margin: 4px 0 0; color: #dbe6fa; }
+  .shots { display: flex; gap: 12px; overflow-x: auto; padding: 8px 0; }
+  .shots img { width: 200px; border-radius: 14px; border: 1px solid #d2dae7; flex: none; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<header><div class="in"><img src="img/logo.png" alt=""><div><h1>Dégâts Maïs</h1><p>Surfaces détruites et pertes de récolte du maïs, du semis à la récolte.</p></div></div></header>
+<main>
+  <p>Dégâts Maïs est l'outil de terrain de l'estimateur de dégâts de gibier sur maïs grain et maïs ensilage. Il transforme les comptages en surfaces détruites et en pertes de récolte, directement sur le téléphone, même sans réseau.</p>
+  <div class="shots"><img src="img/01-dossiers.jpg" alt="Liste des dossiers"><img src="img/04-resultat.jpg" alt="Résultat d'une parcelle"><img src="img/05-synthese.jpg" alt="Synthèse du dossier"></div>
+  <h2>Ce que fait l'application</h2>
+  <ul>
+    <li>Expertise provisoire : lignes détruites au semis, surface détruite, ressemis.</li>
+    <li>Expertise définitive : pieds diffus et lignes détruites, dégâts groupés, pieds détruits par rang, par zone et par parcelle.</li>
+    <li>Rendement à dire d'expert ou par comptage d'épis, conversion du maïs ensilage en matière verte.</li>
+    <li>Dossiers de plusieurs parcelles, synthèse en tableau CSV ou en image, partage par Drive, e-mail ou messagerie.</li>
+    <li>Fonctionne sans réseau, affichage plein soleil, sauvegarde quotidienne sur le téléphone.</li>
+  </ul>
+  <p><b>Outil d'aide au calcul :</b> l'estimateur reste seul responsable de ses constatations et de ses conclusions.</p>
+  <h2>Informations</h2>
+  <ul>
+    <li><a href="confidentialite.html">Politique de confidentialité</a></li>
+    <li><a href="conditions.html">Conditions d'utilisation</a></li>
+    <li>Contact : <a href="mailto:agricarto.contact@gmail.com">agricarto.contact@gmail.com</a></li>
+  </ul>
+  <p class="muted">Éditeur : Jacques Houdaille. Liste des communes : données ouvertes du découpage administratif (INSEE, La Poste), Licence Ouverte Etalab 2.0.</p>
+</main>
+</body>
+</html>
